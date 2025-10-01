@@ -149,7 +149,7 @@ function App() {
           {/* Footer Note */}
           <div className="footer-note">
             <p className="footer-quote">
-              "Make something people want... or at least something that sounds cool"
+              "You also owe us (a minimum of) 7% of your company."
             </p>
             <p className="footer-credit">
               Built with React • Not affiliated with Y Combinator
