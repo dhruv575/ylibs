@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ylibs/static/css/main.096f3fd5.css",
+    "main.js": "/ylibs/static/js/main.2086d3fb.js",
+    "static/js/453.99950405.chunk.js": "/ylibs/static/js/453.99950405.chunk.js",
+    "index.html": "/ylibs/index.html",
+    "main.096f3fd5.css.map": "/ylibs/static/css/main.096f3fd5.css.map",
+    "main.2086d3fb.js.map": "/ylibs/static/js/main.2086d3fb.js.map",
+    "453.99950405.chunk.js.map": "/ylibs/static/js/453.99950405.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.096f3fd5.css",
+    "static/js/main.2086d3fb.js"
+  ]
+}
