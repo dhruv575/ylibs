@@ -1,70 +1,128 @@
-# Getting Started with Create React App
+# Y-Libs 🚀
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fun single-page application that generates random Y Combinator-style startup taglines by combining trendy buzzwords with everyday industries.
+
+## What is Y-Libs?
+
+Y-Libs is like Mad Libs for startup ideas! It randomly combines cutting-edge technology buzzwords (like "Agentic AI", "Blockchain", "Machine Learning") with ordinary industries and services (like "LEGOs", "Dog Walking", "Coffee Shops") to create hilarious and sometimes surprisingly plausible startup taglines.
+
+Examples:
+- **Cursor for LEGOs**
+- **Agentic AI for Cleaning**
+- **Blockchain for Pizza Delivery**
+- **Machine Learning for Dog Walking**
+
+## Features
+
+- 🎰 **Real-time Spinning**: Watch buzzwords and industries randomly cycle through
+- 🎨 **Y Combinator Theme**: Beautiful orange color scheme inspired by YC's brand (with lower opacity)
+- 🎯 **Random Generation**: Generate unique startup taglines with a single click
+- 📱 **Responsive Design**: Works beautifully on desktop and mobile
+- ✨ **Modern UI**: Built with shadcn/ui components and Tailwind CSS
+
+## Tech Stack
+
+- **React 19** - UI framework
+- **Tailwind CSS** - Utility-first CSS framework
+- **shadcn/ui** - High-quality React components
+- **Lucide React** - Beautiful icons
+- **Create React App** - Build tooling
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <your-repo-url>
+cd ycombinator
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm start
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) to view it in your browser
 
 ## Available Scripts
 
-In the project directory, you can run:
-
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Runs the app in development mode. The page will reload when you make changes.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the app for production to the `build` folder. The build is optimized for best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### `npm test`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Launches the test runner in interactive watch mode.
 
-### `npm run eject`
+## How It Works
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The app features two main sections:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. **Technology (Left)**: Displays rapidly cycling tech buzzwords
+2. **Industry (Right)**: Shows randomly changing industries and services
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Click the "Generate Tagline" button to lock in a random combination and create your YC startup idea!
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Customization
 
-## Learn More
+### Adding More Buzzwords
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Edit the `buzzWords` array in `src/App.js`:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```javascript
+const buzzWords = [
+  'Your', 'Custom', 'Buzzwords', 'Here',
+  // ... more words
+];
+```
 
-### Code Splitting
+### Adding More Industries
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Edit the `industries` array in `src/App.js`:
 
-### Analyzing the Bundle Size
+```javascript
+const industries = [
+  'Your', 'Custom', 'Industries', 'Here',
+  // ... more industries
+];
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Changing the Theme
 
-### Making a Progressive Web App
+The Y Combinator orange theme is defined in `src/index.css`. You can customize the colors by modifying the CSS variables:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```css
+:root {
+  --primary: 25 95% 53%; /* YC Orange */
+  /* ... other colors */
+}
+```
 
-### Advanced Configuration
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+This project is not affiliated with Y Combinator.
 
-### Deployment
+## Acknowledgments
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Inspired by Y Combinator's mission to fund startups
+- Built as a fun exploration of the startup naming conventions
+- Logo is the official Y Combinator logo
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Note**: This is a parody/fun project and is not affiliated with or endorsed by Y Combinator.
